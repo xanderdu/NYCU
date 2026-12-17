@@ -1,0 +1,12 @@
+train tcn_31_mix_42 rows 12435 dim 142
+best tcn_31_mix_42 16 0.9518 0.8805 0.7737 7.2
+train tcn_31_mix_88 rows 12435 dim 142
+best tcn_31_mix_88 35 0.9587 0.8996 0.7835 6.1
+train tcn_31_mix_123 rows 12435 dim 142
+best tcn_31_mix_123 25 0.9518 0.8824 0.7741 5.8
+train tcn_31_mid_42 rows 12435 dim 142
+best tcn_31_mid_42 25 0.9297 0.8533 0.7654 6.3
+train tcn_31_mid_88 rows 12435 dim 142
+best tcn_31_mid_88 8 0.9595 0.884 0.7853 6.0
+train tcn_31_mid_123 rows 12435 dim 142
+best tcn_31_mid_123 16 0.9625 0.8833 0.7781 5.9

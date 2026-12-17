@@ -1,0 +1,37 @@
+{
+ "smooth": 0.85,
+ "pmin": 0.55,
+ "move": 0.035,
+ "paths": [
+  "v7.pt",
+  "round3/tcn_31_mid_88.pt"
+ ],
+ "flip": [
+  false,
+  false
+ ],
+ "hashes": [
+  "35e86cde9c84b5efc9d0b950198965dc7bd8c78d3fa69af68118384cc255f8f0",
+  "13f2d39b378e1190f54a9a19e3a1872de138c8785bbda6a41f111bc5f877345a"
+ ],
+ "labels": [
+  "jump_shot",
+  "kick_ball",
+  "fall_down",
+  "push_up",
+  "sit_up",
+  "lunge",
+  "squat",
+  "jump_rope",
+  "walk",
+  "run",
+  "sit_down",
+  "clap",
+  "throw_ball",
+  "pick_up",
+  "hand_waving",
+  "background"
+ ],
+ "clip_score": "mean prefilter probability for dominant track. Missing track counts as failure.",
+ "manifest": "66759b6736371d152ff451b3a605c1b4bf62ca7a90a597cd4c3031011db77db9"
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "group": "ntu:027",
+  "status": "used",
+  "truth": "sit_down",
+  "old": "sit_down",
+  "single": "sit_down",
+  "fused": "sit_down"
+ },
+ {
+  "group": "penn:1007",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:0987",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:0995",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "run",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:0975",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:1035",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:1016",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:1698",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1860",
+  "status": "used",
+  "truth": "squat",
+  "old": "squat",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1886",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "lunge",
+  "fused": "lunge"
+ },
+ {
+  "group": "penn:1783",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1868",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1786",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "hmdb:longestyard",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "hand_waving",
+  "single": "hand_waving",
+  "fused": "background"
+ },
+ {
+  "group": "hmdb:3pointjumpshotpractice092107",
+  "status": "used",
+  "truth": "jump_shot",
+  "old": "kick_ball",
+  "single": "jump_shot",
+  "fused": "jump_shot"
+ },
+ {
+  "group": "hmdb:reggiemillertakesonthreeaverageguysinashootout",
+  "status": "used",
+  "truth": "jump_shot",
+  "old": "sit_down",
+  "single": "jump_shot",
+  "fused": "pick_up"
+ },
+ {
+  "group": "hmdb:agriculturalaviation",
+  "status": "used",
+  "truth": "walk",
+  "old": "throw_ball",
+  "single": "jump_shot",
+  "fused": "jump_shot"
+ },
+ {
+  "group": "hmdb:metacafecoolsoccer",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "run",
+  "single": "kick_ball",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "hmdb:littlechildren",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "sit_down",
+  "single": "sit_down",
+  "fused": "sit_down"
+ },
+ {
+  "group": "hmdb:panicinthestreets",
+  "status": "used",
+  "truth": "walk",
+  "old": "kick_ball",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "hmdb:preparationoffoods256kb",
+  "status": "used",
+  "truth": "walk",
+  "old": "walk",
+  "single": "pick_up",
+  "fused": "pick_up"
+ },
+ {
+  "group": "hmdb:likebeckam",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "background",
+  "single": "kick_ball",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "hmdb:brandonwebmanplayingbasketball",
+  "status": "used",
+  "truth": "jump_shot",
+  "old": "jump_shot",
+  "single": "jump_shot",
+  "fused": "jump_shot"
+ },
+ {
+  "group": "hmdb:learntoshootfromthemaster",
+  "status": "used",
+  "truth": "jump_shot",
+  "old": "jump_shot",
+  "single": "jump_shot",
+  "fused": "jump_shot"
+ }
+]

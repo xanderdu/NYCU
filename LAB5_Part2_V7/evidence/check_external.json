@@ -1,0 +1,202 @@
+[
+ {
+  "group": "charades:Z68L",
+  "status": "used",
+  "truth": "sit_down",
+  "old": "walk",
+  "single": "jump_shot",
+  "fused": "clap"
+ },
+ {
+  "group": "charades:F56T",
+  "status": "used",
+  "truth": "sit_down",
+  "old": "sit_down",
+  "single": "sit_down",
+  "fused": "sit_down"
+ },
+ {
+  "group": "charades:YMXV",
+  "status": "used",
+  "truth": "sit_down",
+  "old": "walk",
+  "single": "sit_down",
+  "fused": "sit_down"
+ },
+ {
+  "group": "charades:DXDI",
+  "status": "used",
+  "truth": "sit_down",
+  "old": "squat",
+  "single": "clap",
+  "fused": "sit_down"
+ },
+ {
+  "group": "ucf:Lunges:g16",
+  "status": "used",
+  "truth": "lunge",
+  "old": "lunge",
+  "single": "lunge",
+  "fused": "lunge"
+ },
+ {
+  "group": "ucf:BodyWeightSquats:g24",
+  "status": "used",
+  "truth": "squat",
+  "old": "squat",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "ucf:SoccerPenalty:g14",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "run",
+  "single": "run",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "ucf:JumpRope:g19",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "ucf:Lunges:g20",
+  "status": "used",
+  "truth": "lunge",
+  "old": "throw_ball",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "ucf:BodyWeightSquats:g16",
+  "status": "used",
+  "truth": "squat",
+  "old": "squat",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "ucf:SoccerPenalty:g16",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "kick_ball",
+  "single": "kick_ball",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "ucf:JumpRope:g21",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "ucf:Lunges:g14",
+  "status": "used",
+  "truth": "lunge",
+  "old": "lunge",
+  "single": "lunge",
+  "fused": "lunge"
+ },
+ {
+  "group": "ucf:BodyWeightSquats:g25",
+  "status": "used",
+  "truth": "squat",
+  "old": "squat",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "ucf:SoccerPenalty:g19",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "ucf:JumpRope:g20",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "ucf:Lunges:g19",
+  "status": "used",
+  "truth": "lunge",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "ucf:BodyWeightSquats:g18",
+  "status": "used",
+  "truth": "squat",
+  "old": "squat",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "ucf:SoccerPenalty:g25",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "kick_ball",
+  "single": "pick_up",
+  "fused": "pick_up"
+ },
+ {
+  "group": "ucf:JumpRope:g18",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "hmdb:bannedcommercialsnikesoccervsninjas",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "run",
+  "single": "run",
+  "fused": "run"
+ },
+ {
+  "group": "hmdb:meanmachine2001part10",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "fall_down",
+  "single": "kick_ball",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "hmdb:dhandhanadhangoal2007wengsubwatchonline316",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "jump_shot",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "hmdb:goal2part1",
+  "status": "used",
+  "truth": "kick_ball",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "hmdb:manwhocheatedhimself512kb",
+  "status": "used",
+  "truth": "sit_down",
+  "old": "sit_down",
+  "single": "sit_down",
+  "fused": "sit_down"
+ }
+]

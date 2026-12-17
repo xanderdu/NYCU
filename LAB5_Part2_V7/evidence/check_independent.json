@@ -1,0 +1,378 @@
+[
+ {
+  "group": "penn:0970",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_shot",
+  "single": "jump_shot",
+  "fused": "jump_shot"
+ },
+ {
+  "group": "penn:0968",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_shot",
+  "single": "kick_ball",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "penn:0981",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:0992",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:1018",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "jump_rope",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:0969",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "penn:1012",
+  "status": "used",
+  "truth": "jump_rope",
+  "old": "walk",
+  "single": "jump_rope",
+  "fused": "jump_rope"
+ },
+ {
+  "group": "penn:1445",
+  "status": "used",
+  "truth": "push_up",
+  "old": "push_up",
+  "single": "push_up",
+  "fused": "push_up"
+ },
+ {
+  "group": "penn:1358",
+  "status": "used",
+  "truth": "push_up",
+  "old": "push_up",
+  "single": "push_up",
+  "fused": "push_up"
+ },
+ {
+  "group": "penn:1393",
+  "status": "used",
+  "truth": "push_up",
+  "old": "background",
+  "single": "clap",
+  "fused": "clap"
+ },
+ {
+  "group": "penn:1533",
+  "status": "used",
+  "truth": "push_up",
+  "old": "push_up",
+  "single": "push_up",
+  "fused": "push_up"
+ },
+ {
+  "group": "penn:1452",
+  "status": "used",
+  "truth": "push_up",
+  "old": "push_up",
+  "single": "fall_down",
+  "fused": "push_up"
+ },
+ {
+  "group": "penn:1392",
+  "status": "used",
+  "truth": "push_up",
+  "old": "run",
+  "single": "background",
+  "fused": "run"
+ },
+ {
+  "group": "penn:1473",
+  "status": "used",
+  "truth": "push_up",
+  "old": "push_up",
+  "single": "push_up",
+  "fused": "push_up"
+ },
+ {
+  "group": "penn:1492",
+  "status": "no_track",
+  "truth": "push_up",
+  "old": "no_track",
+  "single": "no_track",
+  "fused": "no_track"
+ },
+ {
+  "group": "penn:1551",
+  "status": "used",
+  "truth": "push_up",
+  "old": "push_up",
+  "single": "push_up",
+  "fused": "push_up"
+ },
+ {
+  "group": "penn:1391",
+  "status": "used",
+  "truth": "push_up",
+  "old": "push_up",
+  "single": "push_up",
+  "fused": "push_up"
+ },
+ {
+  "group": "penn:1623",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1565",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1575",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1646",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_down",
+  "single": "sit_down",
+  "fused": "sit_down"
+ },
+ {
+  "group": "penn:1644",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1616",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1560",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1629",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1614",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1591",
+  "status": "used",
+  "truth": "sit_up",
+  "old": "sit_up",
+  "single": "sit_up",
+  "fused": "sit_up"
+ },
+ {
+  "group": "penn:1800",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1838",
+  "status": "used",
+  "truth": "squat",
+  "old": "sit_down",
+  "single": "sit_down",
+  "fused": "sit_down"
+ },
+ {
+  "group": "penn:1775",
+  "status": "used",
+  "truth": "squat",
+  "old": "jump_shot",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1681",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1834",
+  "status": "used",
+  "truth": "squat",
+  "old": "jump_shot",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1740",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1825",
+  "status": "used",
+  "truth": "squat",
+  "old": "run",
+  "single": "run",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "penn:1870",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1663",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:1660",
+  "status": "used",
+  "truth": "squat",
+  "old": "lunge",
+  "single": "squat",
+  "fused": "squat"
+ },
+ {
+  "group": "penn:0096",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0087",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0148",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0134",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0140",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0143",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0110",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0026",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0114",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ },
+ {
+  "group": "penn:0069",
+  "status": "used",
+  "truth": "throw_ball",
+  "old": "throw_ball",
+  "single": "throw_ball",
+  "fused": "throw_ball"
+ }
+]

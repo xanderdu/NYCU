@@ -1,0 +1,12 @@
+train tcn_15_orig_42 rows 3666 dim 142
+best tcn_15_orig_42 8 0.9113 0.7827 0.722 3.9
+train tcn_15_weak_42 rows 9118 dim 142
+best tcn_15_weak_42 35 0.9465 0.8612 0.7541 4.4
+train tcn_31_weak_42 rows 9118 dim 142
+best tcn_31_weak_42 35 0.9511 0.875 0.765 4.2
+train tcn_45_weak_42 rows 9118 dim 142
+best tcn_45_weak_42 16 0.9472 0.8726 0.7649 4.0
+train gru_31_weak_42 rows 9118 dim 142
+best gru_31_weak_42 25 0.9335 0.8543 0.7478 4.0
+train gcn_31_weak_42 rows 9118 dim 142
+best gcn_31_weak_42 35 0.9274 0.8467 0.7414 4.9

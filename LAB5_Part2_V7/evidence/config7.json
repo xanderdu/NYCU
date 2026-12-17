@@ -1,0 +1,27 @@
+{
+ "tag": "tcn_31_full_123",
+ "sha": "35e86cde9c84b5efc9d0b950198965dc7bd8c78d3fa69af68118384cc255f8f0",
+ "labels": [
+  "jump_shot",
+  "kick_ball",
+  "fall_down",
+  "push_up",
+  "sit_up",
+  "lunge",
+  "squat",
+  "jump_rope",
+  "walk",
+  "run",
+  "sit_down",
+  "clap",
+  "throw_ball",
+  "pick_up",
+  "hand_waving",
+  "background"
+ ],
+ "smooth": 0.5,
+ "pmin": 0.5,
+ "move": 0.035,
+ "clip_eval": "mean probability, one dominant track per file. Failed detection is incorrect. Separate from full-frame evaluation.",
+ "challenge_sha": "5cf696ce3c75676bc02b017fca3c32f01ec1fe29ef67532d06a2aef850f8de7f"
+}

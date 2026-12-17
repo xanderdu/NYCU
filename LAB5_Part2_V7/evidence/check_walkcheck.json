@@ -1,0 +1,90 @@
+[
+ {
+  "group": "charades:4I2W",
+  "status": "used",
+  "truth": "walk",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "charades:DYEW",
+  "status": "used",
+  "truth": "walk",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "charades:28B0",
+  "status": "used",
+  "truth": "walk",
+  "old": "sit_down",
+  "single": "pick_up",
+  "fused": "pick_up"
+ },
+ {
+  "group": "charades:9PLL",
+  "status": "used",
+  "truth": "walk",
+  "old": "run",
+  "single": "kick_ball",
+  "fused": "kick_ball"
+ },
+ {
+  "group": "charades:Z755",
+  "status": "used",
+  "truth": "walk",
+  "old": "sit_down",
+  "single": "sit_down",
+  "fused": "sit_down"
+ },
+ {
+  "group": "ucf:WalkingWithDog:g18",
+  "status": "used",
+  "truth": "walk",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "ucf:WalkingWithDog:g20",
+  "status": "used",
+  "truth": "walk",
+  "old": "walk",
+  "single": "jump_shot",
+  "fused": "walk"
+ },
+ {
+  "group": "ucf:WalkingWithDog:g12",
+  "status": "used",
+  "truth": "walk",
+  "old": "jump_shot",
+  "single": "jump_shot",
+  "fused": "walk"
+ },
+ {
+  "group": "ucf:WalkingWithDog:g05",
+  "status": "used",
+  "truth": "walk",
+  "old": "sit_down",
+  "single": "pick_up",
+  "fused": "walk"
+ },
+ {
+  "group": "ucf:WalkingWithDog:g13",
+  "status": "used",
+  "truth": "walk",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ },
+ {
+  "group": "ucf:WalkingWithDog:g21",
+  "status": "used",
+  "truth": "walk",
+  "old": "walk",
+  "single": "walk",
+  "fused": "walk"
+ }
+]

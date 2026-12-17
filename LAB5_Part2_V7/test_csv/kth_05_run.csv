@@ -1,0 +1,6 @@
+frame_id,action_label,x_min,y_min,x_max,y_max
+1,run,63,26,104,102
+2,run,50,22,78,102
+3,run,30,15,63,88
+4,run,18,16,42,86
+5,run,6,11,34,85

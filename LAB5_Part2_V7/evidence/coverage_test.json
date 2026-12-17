@@ -1,0 +1,77 @@
+{
+  "jump_shot": {
+    "gt": 29,
+    "person_in_frame": 21,
+    "available": 16
+  },
+  "kick_ball": {
+    "gt": 78,
+    "person_in_frame": 19,
+    "available": 19
+  },
+  "fall_down": {
+    "gt": 23,
+    "person_in_frame": 19,
+    "available": 19
+  },
+  "push_up": {
+    "gt": 68,
+    "person_in_frame": 55,
+    "available": 52
+  },
+  "sit_up": {
+    "gt": 52,
+    "person_in_frame": 52,
+    "available": 52
+  },
+  "lunge": {
+    "gt": 57,
+    "person_in_frame": 57,
+    "available": 57
+  },
+  "squat": {
+    "gt": 62,
+    "person_in_frame": 62,
+    "available": 62
+  },
+  "jump_rope": {
+    "gt": 124,
+    "person_in_frame": 124,
+    "available": 91
+  },
+  "walk": {
+    "gt": 317,
+    "person_in_frame": 316,
+    "available": 313
+  },
+  "run": {
+    "gt": 87,
+    "person_in_frame": 87,
+    "available": 87
+  },
+  "sit_down": {
+    "gt": 64,
+    "person_in_frame": 64,
+    "available": 64
+  },
+  "clap": {
+    "gt": 16,
+    "person_in_frame": 16,
+    "available": 16
+  },
+  "throw_ball": {
+    "gt": 19,
+    "person_in_frame": 18,
+    "available": 18
+  },
+  "pick_up": {
+    "gt": 124,
+    "person_in_frame": 118,
+    "available": 118
+  },
+  "hand_waving": {
+    "gt": 237,
+    "person_in_frame": 237,
+    "available": 237
+  }
+}

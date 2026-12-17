@@ -1,0 +1,35 @@
+{
+ "tags": [
+  "tcn_31_mid_123",
+  "tcn_31_mid_42",
+  "tcn_31_mid_88"
+ ],
+ "hashes": [
+  "42b924c25745cc88bc0f7591be80de850606607298029244d26bbb94ecaad3c8",
+  "ddbb10dee38e4975267069da379189477eb97d5d07bf03bc86d8fc122c319ad0",
+  "13f2d39b378e1190f54a9a19e3a1872de138c8785bbda6a41f111bc5f877345a"
+ ],
+ "choice": "all",
+ "labels": [
+  "jump_shot",
+  "kick_ball",
+  "fall_down",
+  "push_up",
+  "sit_up",
+  "lunge",
+  "squat",
+  "jump_rope",
+  "walk",
+  "run",
+  "sit_down",
+  "clap",
+  "throw_ball",
+  "pick_up",
+  "hand_waving",
+  "background"
+ ],
+ "walkcheck": "1d9f21ce675cbc9987813bfc5be7e113b7e962a9a5564e07c1607ddc3b7d1795",
+ "smooth": 0.5,
+ "pmin": 0.5,
+ "move": 0.035
+}

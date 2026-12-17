@@ -1,0 +1,17 @@
+frame_id,action_label,x_min,y_min,x_max,y_max
+1,sit_down,116,48,182,224
+2,sit_down,117,49,181,223
+3,sit_down,119,54,182,223
+4,sit_down,120,58,182,222
+5,sit_down,123,63,184,222
+6,sit_down,125,71,184,222
+7,sit_down,123,77,186,221
+8,sit_down,121,81,187,222
+9,sit_down,119,89,196,222
+10,sit_down,118,94,197,221
+11,sit_down,116,96,196,222
+12,sit_down,113,95,190,221
+13,sit_down,111,93,197,222
+14,sit_down,110,93,193,222
+15,sit_down,109,92,192,222
+16,sit_down,108,91,190,222

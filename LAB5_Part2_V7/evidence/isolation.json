@@ -1,0 +1,146 @@
+{
+ "stats": {
+  "train": {
+   "clips": 723,
+   "groups": 407,
+   "frames": 24419
+  },
+  "val": {
+   "clips": 66,
+   "groups": 32,
+   "frames": 1534
+  },
+  "test": {
+   "clips": 76,
+   "groups": 42,
+   "frames": 1715
+  },
+  "external": {
+   "clips": 25,
+   "groups": 25,
+   "frames": 1261
+  },
+  "challenge": {
+   "clips": 24,
+   "groups": 24,
+   "frames": 436
+  },
+  "walkcheck": {
+   "clips": 11,
+   "groups": 11,
+   "frames": 552
+  },
+  "independent": {
+   "clips": 47,
+   "groups": 47,
+   "frames": 870
+  }
+ },
+ "cross": {
+  "train vs val": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "train vs test": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "train vs external": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "train vs challenge": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "train vs walkcheck": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "train vs independent": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "val vs test": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "val vs external": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "val vs challenge": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "val vs walkcheck": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "val vs independent": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "test vs external": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "test vs challenge": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "test vs walkcheck": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "test vs independent": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "external vs challenge": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "external vs walkcheck": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "external vs independent": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "challenge vs walkcheck": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "challenge vs independent": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  },
+  "walkcheck vs independent": {
+   "groups": 0,
+   "sha": 0,
+   "frames": 0
+  }
+ }
+}

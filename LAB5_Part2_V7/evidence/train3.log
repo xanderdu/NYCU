@@ -1,0 +1,18 @@
+train tcn_31_walk_42 rows 12435 dim 142
+best tcn_31_walk_42 8 0.932 0.8599 0.7618 7.1
+train tcn_31_walk_88 rows 12435 dim 142
+best tcn_31_walk_88 35 0.9472 0.8582 0.7552 5.3
+train tcn_31_walk_123 rows 12435 dim 142
+best tcn_31_walk_123 25 0.9488 0.9116 0.778 5.7
+train tcn_31_mild_42 rows 12435 dim 142
+best tcn_31_mild_42 25 0.9472 0.8821 0.7672 5.2
+train tcn_31_mild_88 rows 12435 dim 142
+best tcn_31_mild_88 16 0.9411 0.8566 0.7552 5.1
+train tcn_31_mild_123 rows 12435 dim 142
+best tcn_31_mild_123 25 0.9343 0.8568 0.7618 6.1
+train tcn_31_mid_42 rows 12435 dim 142
+best tcn_31_mid_42 25 0.9488 0.8794 0.7707 5.7
+train tcn_31_mid_88 rows 12435 dim 142
+best tcn_31_mid_88 25 0.9572 0.892 0.7805 5.6
+train tcn_31_mid_123 rows 12435 dim 142
+best tcn_31_mid_123 8 0.9442 0.8796 0.7726 6.1

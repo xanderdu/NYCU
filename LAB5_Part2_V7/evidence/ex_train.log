@@ -1,0 +1,12 @@
+train tcn_31_exp_42 rows 9905 dim 142
+best tcn_31_exp_42 8 0.9534 0.8822 0.7652 5.8
+train tcn_31_exp_88 rows 9905 dim 142
+best tcn_31_exp_88 25 0.9534 0.9183 0.7675 4.9
+train tcn_31_exp_123 rows 9905 dim 142
+best tcn_31_exp_123 25 0.9457 0.887 0.7663 4.5
+train tcn_45_exp_42 rows 9905 dim 142
+best tcn_45_exp_42 8 0.9427 0.8495 0.7511 4.3
+train tcn_45_exp_88 rows 9905 dim 142
+best tcn_45_exp_88 25 0.9289 0.8494 0.7425 4.7
+train tcn_45_exp_123 rows 9905 dim 142
+best tcn_45_exp_123 16 0.9381 0.8549 0.7579 4.6
